@@ -22,6 +22,10 @@ Replace these placeholders before launch:
 - Stats numbers and testimonials (all fictional)
 - `public/`: logo files are in place (`logo-wide.png`, `logo-full.png`); swap in a dedicated 1200x630 OG image if you like
 
+## Hidden: Products section
+
+The code and content are kept (`Products.tsx`, `products` in `site.ts`). To restore it, uncomment the import and `<Products />` in `src/app/page.tsx`, add `{ label: "Products", href: "#products" }` to `nav`, and optionally add back the footer column (widen the footer grid to four columns) and the `products` terminal command.
+
 ## Contact form
 
 `src/app/api/contact/route.ts` validates and logs only. Wire it to email (Resend, SendGrid, SMTP), a CRM, or a Slack webhook.

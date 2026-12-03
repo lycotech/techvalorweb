@@ -5,7 +5,10 @@ import Navbar from "@/components/Navbar";
 import Terminal from "@/components/Terminal";
 import Hero from "@/components/sections/Hero";
 import Services from "@/components/sections/Services";
-import Products from "@/components/sections/Products";
+// Products section hidden for now. To restore: uncomment this import and <Products /> below,
+// then re-add the nav link, footer column and terminal command (see README).
+// import Products from "@/components/sections/Products";
+import Clients from "@/components/sections/Clients";
 import TechStack from "@/components/sections/TechStack";
 import Process from "@/components/sections/Process";
 import Stats from "@/components/sections/Stats";
@@ -24,7 +27,8 @@ export default function Home() {
       <main id="top">
         <Hero />
         <Services />
-        <Products />
+        {/* <Products /> */}
+        <Clients />
         <TechStack />
         <Process />
         <Stats />

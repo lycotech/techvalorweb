@@ -49,7 +49,7 @@ export default function Terminal() {
     if (cmd === "exit") { setOpen(false); return; }
     const out = commands[cmd] ?? `command not found: ${cmd}. Try "help".`;
     setLog((l) => [...l, { cmd, out }]);
-    const anchors: Record<string, string> = { services: "#services", products: "#products", contact: "#contact" };
+    const anchors: Record<string, string> = { services: "#services", clients: "#clients", contact: "#contact" };
     if (anchors[cmd]) setTimeout(() => { setOpen(false); document.querySelector(anchors[cmd])?.scrollIntoView({ behavior: "smooth" }); }, 700);
   };
 

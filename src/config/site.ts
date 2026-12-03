@@ -37,7 +37,7 @@ export const site = {
 
 export const nav = [
   { label: "Services", href: "#services" },
-  { label: "Products", href: "#products" },
+  { label: "Clients", href: "#clients" },
   { label: "Stack", href: "#stack" },
   { label: "Process", href: "#process" },
   { label: "Contact", href: "#contact" },
@@ -54,7 +54,7 @@ export const hero = {
     "all systems operational ✓",
   ],
   primaryCta: { label: "Start a Project", href: "#contact" },
-  secondaryCta: { label: "See Our Work", href: "#products" },
+  secondaryCta: { label: "See Our Work", href: "#clients" },
 };
 
 export type ServiceIcon = "fintech" | "business" | "app";
@@ -171,6 +171,22 @@ export const process = [
   { step: "05", title: "Support", text: "SLAs, upgrades and a team that picks up the phone." },
 ];
 
+export const clients: { name: string; sector: string; work: string; url?: string }[] = [
+  { name: "Invest-Trust Asset Management Ltd", sector: "Asset management", work: "Website and office automation built on ERPNext.", url: "https://www.investtrustasset.com/" },
+  { name: "Commerce Alliance Holdings Limited", sector: "Holdings", work: "Corporate website.", url: "https://www.commerceallianceholdings.com/" },
+  { name: "MC Kadan", sector: "Business systems", work: "Office ERP built on ERPNext." },
+  { name: "Sigma Securities Limited", sector: "Securities", work: "Corporate website.", url: "https://sigmasecuritiesltd.com.ng/" },
+  { name: "Airoyal Hotel & Suites", sector: "Hospitality", work: "eZee FrontDesk and eZee BurrP deployment, plus website.", url: "https://airoyalhotel.com/" },
+  { name: "Proof Hotel & Lounge", sector: "Hospitality", work: "eZee FrontDesk and eZee BurrP deployment." },
+  { name: "GetPayBridge", sector: "Fintech", work: "Fintech application.", url: "https://getpaybridge.com" },
+  { name: "Zekured", sector: "Microfinance", work: "Website and microfinance application.", url: "https://zekured.com" },
+];
+
+export const partners: { name: string; url?: string }[] = [
+  { name: "eZee PMS" },
+  { name: "StayView", url: "https://stayview.com.ng" },
+];
+
 export const stats = [
   { label: "Projects delivered", value: 120, suffix: "+" },
   { label: "Uptime", value: 99.9, suffix: "%", decimals: 1 },
@@ -216,14 +232,13 @@ export const testimonials = [
 ];
 
 export const footerLinks = [
-  { title: "Company", links: [{ label: "Services", href: "#services" }, { label: "Process", href: "#process" }, { label: "Contact", href: "#contact" }] },
-  { title: "Products", links: [{ label: "GetPayBridge", href: "#products" }, { label: "StayView PMS", href: "#products" }, { label: "StayView Mart", href: "#products" }, { label: "StayView POS", href: "#products" }] },
+  { title: "Company", links: [{ label: "Services", href: "#services" }, { label: "Clients", href: "#clients" }, { label: "Process", href: "#process" }, { label: "Contact", href: "#contact" }] },
 ];
 
 export const commands: Record<string, string> = {
-  help: "Commands: help, services, products, contact, status, whoami, clear, exit",
+  help: "Commands: help, services, clients, contact, status, whoami, clear, exit",
   services: "Fintech · Business software · Mobile & web apps",
-  products: "GetPayBridge · StayView PMS · StayView Mart · StayView POS",
+  clients: "Invest-Trust · Commerce Alliance · MC Kadan · Sigma Securities · Airoyal · Proof Hotel · GetPayBridge · Zekured",
   contact: "info@techvalorng.com · hello@techvalorng.com · +234 90 1416 9405",
   status: "All systems operational ✓",
   whoami: "A curious visitor. Welcome to Techvalor.",
