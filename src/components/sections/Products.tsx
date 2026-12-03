@@ -42,7 +42,7 @@ function Browser({ p }: { p: Product }) {
         <span className="h-2.5 w-2.5 rounded-full bg-yellow-400/70" />
         <span className="h-2.5 w-2.5 rounded-full bg-emerald/70" />
         <span className="ml-3 flex-1 truncate rounded-md bg-black/30 px-3 py-1 font-mono text-xs text-muted">
-          app.{p.id}.ng/dashboard
+          {p.url.replace("https://", "")}
         </span>
       </div>
       <div className="p-5">
@@ -58,8 +58,8 @@ function Browser({ p }: { p: Product }) {
         </div>
         <div className="mt-4 rounded-xl border border-white/10 bg-white/[.02] p-4">
           <div className="mb-3 flex items-center justify-between text-xs text-muted">
-            <span>Performance · last 10 days</span>
-            <span className="flex items-center gap-1 text-emerald"><span className="h-1.5 w-1.5 animate-pulse rounded-full bg-emerald" /> live</span>
+            <span>Dashboard preview</span>
+            <span className="flex items-center gap-1 text-emerald"><span className="h-1.5 w-1.5 animate-pulse rounded-full bg-emerald" /> illustrative</span>
           </div>
           <Chart bars={p.bars} color={p.accent} />
         </div>
@@ -151,7 +151,10 @@ export default function Products() {
                   </li>
                 ))}
               </ul>
-              <a href="#contact" className="btn btn-ghost mt-8">Request a demo →</a>
+              <div className="mt-8 flex flex-wrap gap-3">
+                <a href="#contact" className="btn btn-ghost">Request a demo →</a>
+                <a href={p.url} target="_blank" rel="noopener noreferrer" className="btn btn-ghost">Visit website ↗</a>
+              </div>
             </div>
 
             <div className="relative">

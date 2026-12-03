@@ -18,7 +18,7 @@ export const site = {
   url: "https://techvalorng.com",
   tagline: "We engineer software that moves business forward.",
   description:
-    "Techvalor Ent is a Lagos-based software company building fintech, ERP, POS, hospitality, mobile and web software for businesses.",
+    "Techvalor Ent is a Lagos-based software company building fintech, hotel, retail and restaurant software, plus mobile and web apps.",
   email: "info@techvalorng.com", // primary: all form submissions go here
   emailAlt: "hello@techvalorng.com",
   phone: "+234 90 1416 9405",
@@ -48,8 +48,8 @@ export const hero = {
   lines: ["We engineer software", "that moves business", "forward."],
   terminal: [
     "deploying fintech rails…",
-    "provisioning ERP workspace…",
-    "syncing POS terminals…",
+    "opening StayView front desk…",
+    "syncing Mart tills…",
     "shipping mobile and web releases…",
     "all systems operational ✓",
   ],
@@ -71,16 +71,16 @@ export const services: {
     id: "fintech",
     icon: "fintech",
     title: "Fintech & Payments",
-    blurb: "Payment rails built for speed, safety and scale.",
-    details: ["GetPayBridge gateway", "Wallets & virtual accounts", "Reconciliation & settlement"],
+    blurb: "Financial products built around how people work and get paid.",
+    details: ["GetPayBridge earned-income access", "Payroll-linked settlement", "Payment integrations"],
     accent: theme.cyan,
   },
   {
     id: "business",
     icon: "business",
     title: "Business Software",
-    blurb: "ERP, POS and hospitality systems that run your operation.",
-    details: ["ERP & inventory", "POS for retail & food", "StayView hotel PMS/POS"],
+    blurb: "Hotel, retail and restaurant systems that run your operation.",
+    details: ["StayView PMS for hotels", "StayView Mart for retail", "StayView POS for restaurants & bars"],
     accent: theme.violet,
   },
   {
@@ -93,54 +93,29 @@ export const services: {
   },
 ];
 
+// Copy summarised from getpaybridge.com and stayview.com.ng. KPI and chart numbers are illustrative.
 export const products = [
   {
     id: "getpaybridge",
     name: "GetPayBridge",
     tag: "Fintech",
-    pitch: "One API to accept, route and settle payments across cards, transfers and wallets.",
+    url: "https://getpaybridge.com",
+    pitch: "Employer-enabled access to part of verified earned income, with the cost and payday impact shown before you confirm.",
     accent: theme.cyan,
     kpis: [
-      { label: "Volume today", value: 48.2, prefix: "₦", suffix: "M", decimals: 1 },
-      { label: "Success rate", value: 99.4, suffix: "%", decimals: 1 },
-      { label: "Transactions", value: 12840, suffix: "" },
+      { label: "Monthly income", value: 450, prefix: "₦", suffix: "K" },
+      { label: "Can bridge", value: 100, prefix: "₦", suffix: "K" },
+      { label: "At payday", value: 350, prefix: "₦", suffix: "K" },
     ],
     bars: [38, 52, 44, 68, 59, 81, 73, 92, 84, 96],
-    features: ["Unified payments API", "Instant webhooks", "Auto reconciliation"],
+    features: ["Earned-income access", "Works around your payroll", "Clear cost before you confirm"],
   },
   {
-    id: "erp",
-    name: "Techvalor ERP",
-    tag: "Business",
-    pitch: "Finance, inventory, HR and procurement in one modular workspace.",
-    accent: theme.violet,
-    kpis: [
-      { label: "Open orders", value: 326, suffix: "" },
-      { label: "Stock accuracy", value: 98.7, suffix: "%", decimals: 1 },
-      { label: "Monthly revenue", value: 126.4, prefix: "₦", suffix: "M", decimals: 1 },
-    ],
-    bars: [30, 42, 40, 55, 62, 58, 74, 70, 86, 90],
-    features: ["Multi-branch inventory", "Payroll & HR", "Live financial reports"],
-  },
-  {
-    id: "pos",
-    name: "Techvalor POS",
-    tag: "Retail",
-    pitch: "Fast, offline-capable point of sale for shops, restaurants and pharmacies.",
-    accent: theme.emerald,
-    kpis: [
-      { label: "Sales today", value: 3.8, prefix: "₦", suffix: "M", decimals: 1 },
-      { label: "Avg. basket", value: 12400, prefix: "₦", suffix: "" },
-      { label: "Terminals online", value: 24, suffix: "" },
-    ],
-    bars: [20, 35, 48, 40, 66, 72, 60, 78, 88, 82],
-    features: ["Works offline", "Barcode & receipts", "Multi-store sync"],
-  },
-  {
-    id: "stayview",
-    name: "StayView",
-    tag: "Hospitality",
-    pitch: "Hotel PMS and POS: reservations, housekeeping, billing and bar & restaurant.",
+    id: "stayview-pms",
+    name: "StayView PMS",
+    tag: "Hotels",
+    url: "https://stayview.com.ng",
+    pitch: "Property management for Nigerian hotels: front desk, reservations, housekeeping, folios and night audit in one place.",
     accent: theme.violet,
     kpis: [
       { label: "Occupancy", value: 87, suffix: "%" },
@@ -148,7 +123,37 @@ export const products = [
       { label: "RevPAR", value: 38500, prefix: "₦", suffix: "" },
     ],
     bars: [50, 58, 64, 60, 72, 80, 78, 88, 92, 87],
-    features: ["Room & rate manager", "Folio & night audit", "Integrated bar/restaurant POS"],
+    features: ["Live room board & reservations", "Guest folios & city ledger", "Night audit & reports"],
+  },
+  {
+    id: "stayview-mart",
+    name: "StayView Mart",
+    tag: "Retail",
+    url: "https://stayview.com.ng",
+    pitch: "Counter POS for supermarkets and hotel shops: scan, take payment, and stock updates as the sale completes.",
+    accent: theme.emerald,
+    kpis: [
+      { label: "Sales today", value: 3.8, prefix: "₦", suffix: "M", decimals: 1 },
+      { label: "Avg. basket", value: 12400, prefix: "₦", suffix: "" },
+      { label: "Tills open", value: 4, suffix: "" },
+    ],
+    bars: [20, 35, 48, 40, 66, 72, 60, 78, 88, 82],
+    features: ["Barcode scanning & search", "Cash, card & transfer", "Live stock, loyalty & VAT"],
+  },
+  {
+    id: "stayview-pos",
+    name: "StayView POS",
+    tag: "Restaurant & Bar",
+    url: "https://stayview.com.ng",
+    pitch: "Outlet, StayView's restaurant and bar POS, for dine-in, takeaway and room service orders.",
+    accent: theme.cyan,
+    kpis: [
+      { label: "Open tables", value: 18, suffix: "" },
+      { label: "Orders today", value: 164, suffix: "" },
+      { label: "Sales today", value: 1.2, prefix: "₦", suffix: "M", decimals: 1 },
+    ],
+    bars: [30, 42, 40, 55, 62, 58, 74, 70, 86, 90],
+    features: ["Kitchen tickets & tables", "Post charges to guest folios", "Shift reports & manager PIN"],
   },
 ];
 
@@ -176,11 +181,11 @@ export const stats = [
 export const code = {
   filename: "payments.ts",
   lines: [
-    `import { GetPayBridge } from "@getpaybridge/sdk";`,
+    `import { Payments } from "@your-company/payments";`,
     ``,
-    `const gpb = new GetPayBridge(process.env.GPB_SECRET);`,
+    `const api = new Payments(process.env.PAYMENTS_SECRET);`,
     ``,
-    `const charge = await gpb.payments.create({`,
+    `const charge = await api.charges.create({`,
     `  amount: 2500000,        // ₦25,000.00 in kobo`,
     `  currency: "NGN",`,
     `  customer: "cus_8f2a91",`,
@@ -193,11 +198,6 @@ export const code = {
 };
 
 export const testimonials = [
-  {
-    quote: "Techvalor rebuilt our POS and ERP in one quarter. Month-end now takes hours, not days.",
-    name: "Adaeze Okafor",
-    role: "COO, Placeholder Retail Ltd",
-  },
   {
     quote: "StayView transformed how our front desk and restaurant work together. Zero downtime since go-live.",
     name: "Tunde Bakare",
@@ -217,13 +217,13 @@ export const testimonials = [
 
 export const footerLinks = [
   { title: "Company", links: [{ label: "Services", href: "#services" }, { label: "Process", href: "#process" }, { label: "Contact", href: "#contact" }] },
-  { title: "Products", links: [{ label: "GetPayBridge", href: "#products" }, { label: "ERP", href: "#products" }, { label: "POS", href: "#products" }, { label: "StayView", href: "#products" }] },
+  { title: "Products", links: [{ label: "GetPayBridge", href: "#products" }, { label: "StayView PMS", href: "#products" }, { label: "StayView Mart", href: "#products" }, { label: "StayView POS", href: "#products" }] },
 ];
 
 export const commands: Record<string, string> = {
   help: "Commands: help, services, products, contact, status, whoami, clear, exit",
   services: "Fintech · Business software · Mobile & web apps",
-  products: "GetPayBridge · ERP · POS · StayView",
+  products: "GetPayBridge · StayView PMS · StayView Mart · StayView POS",
   contact: "info@techvalorng.com · hello@techvalorng.com · +234 90 1416 9405",
   status: "All systems operational ✓",
   whoami: "A curious visitor. Welcome to Techvalor.",

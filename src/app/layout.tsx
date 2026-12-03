@@ -11,7 +11,7 @@ export const metadata: Metadata = {
   metadataBase: new URL(site.url),
   title: { default: `${site.name} | Software & Fintech Company in Lagos`, template: `%s | ${site.name}` },
   description: site.description,
-  keywords: ["software company Lagos", "fintech Nigeria", "ERP", "POS", "hotel PMS", "mobile app development"],
+  keywords: ["software company Lagos", "fintech Nigeria", "hotel PMS", "restaurant POS", "supermarket POS", "earned wage access", "mobile app development"],
   openGraph: {
     title: site.name,
     description: site.description,

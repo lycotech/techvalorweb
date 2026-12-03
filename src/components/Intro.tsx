@@ -5,7 +5,7 @@ import Logo from "./ui/Logo";
 
 const LINES = [
   "> booting techvalor.os",
-  "> loading modules … fintech, erp, pos, apps",
+  "> loading modules … fintech, pms, pos, apps",
   "> establishing secure link to Lagos",
   "> ready.",
 ];
