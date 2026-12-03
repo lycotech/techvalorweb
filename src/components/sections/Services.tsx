@@ -30,10 +30,6 @@ function Icon({ name, color }: { name: ServiceIcon; color: string }) {
         <motion.path d="M21 38h6" {...common} {...draw} />
         <motion.path d="M20 16l-4 4 4 4M28 16l4 4-4 4" {...common} {...draw} />
       </>)}
-      {name === "network" && (<>
-        <motion.circle cx="24" cy="24" r="4" {...common} {...draw} />
-        <motion.path d="M13 13a16 16 0 0122 0M13 35a16 16 0 0022 0M7 7a24 24 0 0134 0M7 41a24 24 0 0034 0" {...common} {...draw} />
-      </>)}
     </svg>
   );
 }
@@ -45,9 +41,9 @@ export default function Services() {
         <SectionHeading
           eyebrow="services"
           title={<>Everything your business needs to <span className="text-gradient">run on software</span>.</>}
-          text="From payments to the network under your desk, one team, one standard of engineering."
+          text="From payments to point of sale to mobile apps: one team, one standard of engineering."
         />
-        <div className="grid gap-6 md:grid-cols-2">
+        <div className="grid gap-6 md:grid-cols-3">
           {services.map((s, i) => (
             <Reveal key={s.id} delay={i * 0.08}>
               <TiltCard glow={s.accent} className="glass h-full rounded-3xl p-8">

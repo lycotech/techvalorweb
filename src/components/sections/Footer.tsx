@@ -8,7 +8,7 @@ export default function Footer() {
         <div className="grid gap-10 md:grid-cols-[1.5fr_1fr_1fr_1fr]">
           <div>
             <div className="flex items-center gap-3">
-              <Logo size={32} />
+              <Logo size={60} />
               <span className="font-display text-lg font-semibold">{site.name}</span>
             </div>
             <p className="mt-4 max-w-xs text-sm text-muted">{site.tagline}</p>
@@ -47,8 +47,8 @@ export default function Footer() {
             System status: all systems operational
           </p>
         </div>
-        <p className="mt-6 text-center font-mono text-[11px] text-slate-600">
-          psst… type <span className="text-slate-400">help</span> or press Ctrl/⌘ + K
+        <p className="mt-6 text-center font-mono text-[11px] text-slate-400">
+          psst… type <span className="text-white">help</span> or press Ctrl/⌘ + K
         </p>
       </div>
     </footer>

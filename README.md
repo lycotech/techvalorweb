@@ -20,7 +20,7 @@ Everything lives in [`src/config/site.ts`](src/config/site.ts): theme colors, co
 Replace these placeholders before launch:
 - `site.url`, `email`, `phone`, `whatsapp` (international format, no `+`), `socials`
 - Stats numbers and testimonials (all fictional)
-- `public/`: logo files are in place (`logo-mark.png`, `logo-full.png`); swap in a dedicated 1200x630 OG image if you like
+- `public/`: logo files are in place (`logo-wide.png`, `logo-full.png`); swap in a dedicated 1200x630 OG image if you like
 
 ## Contact form
 

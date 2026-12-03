@@ -4,12 +4,12 @@
  */
 
 export const theme = {
-  bg: "#0A0E1A",
-  surface: "#0F1526",
+  bg: "#232F4B",
+  surface: "#2C395A",
   cyan: "#22D3EE",
   violet: "#8B5CF6",
   emerald: "#34D399",
-  muted: "#94A3B8",
+  muted: "#C2CDE0",
 };
 
 export const site = {
@@ -18,7 +18,7 @@ export const site = {
   url: "https://techvalorng.com",
   tagline: "We engineer software that moves business forward.",
   description:
-    "Techvalor Ent is a Lagos-based software company building fintech, ERP, POS, hospitality, mobile and network infrastructure for businesses.",
+    "Techvalor Ent is a Lagos-based software company building fintech, ERP, POS, hospitality, mobile and web software for businesses.",
   email: "info@techvalorng.com", // primary: all form submissions go here
   emailAlt: "hello@techvalorng.com",
   phone: "+234 90 1416 9405",
@@ -40,7 +40,6 @@ export const nav = [
   { label: "Products", href: "#products" },
   { label: "Stack", href: "#stack" },
   { label: "Process", href: "#process" },
-  { label: "Network", href: "#network" },
   { label: "Contact", href: "#contact" },
 ];
 
@@ -51,14 +50,14 @@ export const hero = {
     "deploying fintech rails…",
     "provisioning ERP workspace…",
     "syncing POS terminals…",
-    "routing traffic over Starlink…",
+    "shipping mobile and web releases…",
     "all systems operational ✓",
   ],
   primaryCta: { label: "Start a Project", href: "#contact" },
   secondaryCta: { label: "See Our Work", href: "#products" },
 };
 
-export type ServiceIcon = "fintech" | "business" | "app" | "network";
+export type ServiceIcon = "fintech" | "business" | "app";
 
 export const services: {
   id: string;
@@ -91,14 +90,6 @@ export const services: {
     blurb: "Custom builds, from MVP to on-demand platforms.",
     details: ["Taxi & delivery platforms", "Customer & vendor portals", "iOS, Android & web"],
     accent: theme.emerald,
-  },
-  {
-    id: "network",
-    icon: "network",
-    title: "Network & IT Infrastructure",
-    blurb: "Reliable connectivity, from the router to the rack.",
-    details: ["MikroTik & Starlink", "Hotspot & billing systems", "Server administration"],
-    accent: theme.cyan,
   },
 ];
 
@@ -164,7 +155,7 @@ export const products = [
 export const stack = [
   "Next.js", "React", "TypeScript", "Node.js", "Python", "Laravel", "PostgreSQL", "MySQL",
   "Redis", "Docker", "Kubernetes", "AWS", "Linux", "Nginx", "Flutter", "React Native",
-  "MikroTik", "Starlink", "RouterOS", "Cloudflare",
+  "Cloudflare",
 ];
 
 export const process = [
@@ -174,12 +165,6 @@ export const process = [
   { step: "04", title: "Deploy", text: "Automated releases, monitoring and a calm, rehearsed go-live." },
   { step: "05", title: "Support", text: "SLAs, upgrades and a team that picks up the phone." },
 ];
-
-export const network = {
-  title: "Infrastructure that stays up.",
-  text: "From fibre and Starlink uplinks to MikroTik gateways, hotspot billing and hardened servers, we design networks that keep working when it matters.",
-  bullets: ["Dual-WAN failover", "Captive portal & voucher billing", "Monitoring & alerting"],
-};
 
 export const stats = [
   { label: "Projects delivered", value: 120, suffix: "+" },
@@ -219,11 +204,6 @@ export const testimonials = [
     role: "GM, Placeholder Hotels",
   },
   {
-    quote: "Our hotspot network used to drop daily. Their MikroTik and Starlink setup has been rock solid.",
-    name: "Ngozi Eze",
-    role: "Director, Placeholder Estates",
-  },
-  {
     quote: "The payments integration went live in two weeks and settlement finally reconciles by itself.",
     name: "Ibrahim Musa",
     role: "CTO, Placeholder Fintech",
@@ -242,7 +222,7 @@ export const footerLinks = [
 
 export const commands: Record<string, string> = {
   help: "Commands: help, services, products, contact, status, whoami, clear, exit",
-  services: "Fintech · Business software · Mobile & web apps · Network & IT",
+  services: "Fintech · Business software · Mobile & web apps",
   products: "GetPayBridge · ERP · POS · StayView",
   contact: "info@techvalorng.com · hello@techvalorng.com · +234 90 1416 9405",
   status: "All systems operational ✓",

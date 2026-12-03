@@ -30,15 +30,15 @@ export default function Navbar() {
         scrolled ? "border-b border-white/10 bg-bg/70 backdrop-blur-xl" : "border-b border-transparent"
       }`}
     >
-      <nav aria-label="Primary" className="mx-auto flex h-16 max-w-[1180px] items-center justify-between px-5 md:px-8">
+      <nav aria-label="Primary" className="mx-auto flex h-[72px] max-w-[1180px] items-center justify-between px-5 md:px-8">
         <a href="#top" className="flex items-center gap-3" aria-label={`${site.name} home`}>
-          <Logo size={30} />
+          <Logo size={48} />
           <span className="font-display text-lg font-semibold tracking-tight">
             Techvalor<span className="text-cyan">.</span>
           </span>
         </a>
 
-        <ul className="hidden items-center gap-8 md:flex">
+        <ul className="hidden items-center gap-8 lg:flex">
           {nav.map((n) => (
             <li key={n.href}>
               <a href={n.href} className="group relative text-sm text-muted transition-colors hover:text-white">
@@ -49,14 +49,14 @@ export default function Navbar() {
           ))}
         </ul>
 
-        <div className="hidden md:block">
+        <div className="hidden lg:block">
           <Magnetic strength={0.25}>
             <a href="#contact" className="btn btn-primary !py-2 text-sm">Start a Project</a>
           </Magnetic>
         </div>
 
         <button
-          className="flex h-10 w-10 flex-col items-center justify-center gap-[5px] md:hidden"
+          className="flex h-10 w-10 flex-col items-center justify-center gap-[5px] lg:hidden"
           aria-label="Toggle menu"
           aria-expanded={open}
           onClick={() => setOpen((v) => !v)}
@@ -73,7 +73,7 @@ export default function Navbar() {
             initial={{ opacity: 0, y: -10 }}
             animate={{ opacity: 1, y: 0 }}
             exit={{ opacity: 0, y: -10 }}
-            className="glass mx-4 mb-4 rounded-2xl p-4 md:hidden"
+            className="glass mx-4 mb-4 rounded-2xl p-4 lg:hidden"
           >
             {nav.map((n) => (
               <li key={n.href}>

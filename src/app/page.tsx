@@ -8,7 +8,6 @@ import Services from "@/components/sections/Services";
 import Products from "@/components/sections/Products";
 import TechStack from "@/components/sections/TechStack";
 import Process from "@/components/sections/Process";
-import Network from "@/components/sections/Network";
 import Stats from "@/components/sections/Stats";
 import CodeShowcase from "@/components/sections/CodeShowcase";
 import Testimonials from "@/components/sections/Testimonials";
@@ -28,7 +27,6 @@ export default function Home() {
         <Products />
         <TechStack />
         <Process />
-        <Network />
         <Stats />
         <CodeShowcase />
         <Testimonials />

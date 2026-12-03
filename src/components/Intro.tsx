@@ -5,7 +5,7 @@ import Logo from "./ui/Logo";
 
 const LINES = [
   "> booting techvalor.os",
-  "> loading modules … fintech, erp, pos, network",
+  "> loading modules … fintech, erp, pos, apps",
   "> establishing secure link to Lagos",
   "> ready.",
 ];
@@ -41,7 +41,7 @@ export default function Intro() {
           aria-label="Loading"
         >
           <motion.div initial={{ scale: 0.6, opacity: 0 }} animate={{ scale: 1, opacity: 1 }} transition={{ duration: 0.6 }}>
-            <Logo size={72} />
+            <Logo size={112} />
           </motion.div>
           <div className="mt-8 h-24 w-[min(90vw,420px)] font-mono text-sm text-cyan">
             {LINES.slice(0, count).map((l) => (

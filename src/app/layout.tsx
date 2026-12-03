@@ -9,9 +9,9 @@ const mono = JetBrains_Mono({ subsets: ["latin"], variable: "--font-mono", displ
 
 export const metadata: Metadata = {
   metadataBase: new URL(site.url),
-  title: { default: `${site.name} | Software, Fintech & Infrastructure in Lagos`, template: `%s | ${site.name}` },
+  title: { default: `${site.name} | Software & Fintech Company in Lagos`, template: `%s | ${site.name}` },
   description: site.description,
-  keywords: ["software company Lagos", "fintech Nigeria", "ERP", "POS", "hotel PMS", "MikroTik", "Starlink", "mobile app development"],
+  keywords: ["software company Lagos", "fintech Nigeria", "ERP", "POS", "hotel PMS", "mobile app development"],
   openGraph: {
     title: site.name,
     description: site.description,
