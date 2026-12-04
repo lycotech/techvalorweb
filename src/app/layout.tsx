@@ -1,17 +1,15 @@
 import type { Metadata, Viewport } from "next";
-import { Space_Grotesk, Inter, JetBrains_Mono } from "next/font/google";
+import { Archivo } from "next/font/google";
 import "./globals.css";
 import { site, theme } from "@/config/site";
 
-const display = Space_Grotesk({ subsets: ["latin"], variable: "--font-display", display: "swap" });
-const sans = Inter({ subsets: ["latin"], variable: "--font-sans", display: "swap" });
-const mono = JetBrains_Mono({ subsets: ["latin"], variable: "--font-mono", display: "swap" });
+const sans = Archivo({ subsets: ["latin"], variable: "--font-sans", display: "swap" });
 
 export const metadata: Metadata = {
   metadataBase: new URL(site.url),
   title: { default: `${site.name} | Software & Fintech Company in Lagos`, template: `%s | ${site.name}` },
   description: site.description,
-  keywords: ["software company Lagos", "fintech Nigeria", "hotel PMS", "restaurant POS", "supermarket POS", "earned wage access", "mobile app development"],
+  keywords: ["software company Lagos", "fintech Nigeria", "hotel PMS", "restaurant POS", "ERPNext Nigeria", "website design Lagos", "mobile app development"],
   openGraph: {
     title: site.name,
     description: site.description,
@@ -25,7 +23,7 @@ export const metadata: Metadata = {
   alternates: { canonical: "/" },
 };
 
-export const viewport: Viewport = { themeColor: theme.bg, colorScheme: "dark" };
+export const viewport: Viewport = { themeColor: theme.paper, colorScheme: "light" };
 
 const jsonLd = {
   "@context": "https://schema.org",
@@ -41,7 +39,7 @@ const jsonLd = {
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="en" className={`${display.variable} ${sans.variable} ${mono.variable}`}>
+    <html lang="en" className={sans.variable}>
       <body>
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
         {children}

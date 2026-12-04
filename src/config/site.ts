@@ -4,12 +4,11 @@
  */
 
 export const theme = {
-  bg: "#232F4B",
-  surface: "#2C395A",
-  cyan: "#22D3EE",
-  violet: "#8B5CF6",
-  emerald: "#34D399",
-  muted: "#C2CDE0",
+  paper: "#F7F6F2",
+  ink: "#141A26",
+  soft: "#4C5568",
+  line: "#D9D6CC",
+  brand: "#2956A0", // from the logo
 };
 
 export const site = {
@@ -36,60 +35,34 @@ export const site = {
 };
 
 export const nav = [
+  { label: "Work", href: "#work" },
   { label: "Services", href: "#services" },
-  { label: "Clients", href: "#clients" },
-  { label: "Stack", href: "#stack" },
   { label: "Process", href: "#process" },
   { label: "Contact", href: "#contact" },
 ];
 
 export const hero = {
-  eyebrow: "Lagos · Nigeria · Worldwide",
-  lines: ["We engineer software", "that moves business", "forward."],
-  terminal: [
-    "deploying fintech rails…",
-    "opening StayView front desk…",
-    "syncing Mart tills…",
-    "shipping mobile and web releases…",
-    "all systems operational ✓",
-  ],
-  primaryCta: { label: "Start a Project", href: "#contact" },
-  secondaryCta: { label: "See Our Work", href: "#clients" },
+  title: "Software for finance, hotels and growing businesses.",
+  text: "Techvalor is a software company in Lagos. We build websites, business systems and financial applications, and we deploy the hotel software our clients run every day.",
+  primaryCta: { label: "Start a project", href: "#contact" },
+  secondaryCta: { label: "See our work", href: "#work" },
 };
 
-export type ServiceIcon = "fintech" | "business" | "app";
-
-export const services: {
-  id: string;
-  icon: ServiceIcon;
-  title: string;
-  blurb: string;
-  details: string[];
-  accent: string;
-}[] = [
+export const services: { title: string; blurb: string; details: string[] }[] = [
   {
-    id: "fintech",
-    icon: "fintech",
-    title: "Fintech & Payments",
+    title: "Fintech and payments",
     blurb: "Financial products built around how people work and get paid.",
-    details: ["GetPayBridge earned-income access", "Payroll-linked settlement", "Payment integrations"],
-    accent: theme.cyan,
+    details: ["GetPayBridge earned-income access", "Microfinance applications", "Payment integrations"],
   },
   {
-    id: "business",
-    icon: "business",
-    title: "Business Software",
-    blurb: "Hotel, retail and restaurant systems that run your operation.",
-    details: ["StayView PMS for hotels", "StayView Mart for retail", "StayView POS for restaurants & bars"],
-    accent: theme.violet,
+    title: "Business software",
+    blurb: "Systems that run the office, the front desk and the till.",
+    details: ["Office automation on ERPNext", "eZee FrontDesk and BurrP deployment", "StayView PMS, Mart and POS"],
   },
   {
-    id: "apps",
-    icon: "app",
-    title: "Mobile & Web Apps",
-    blurb: "Custom builds, from MVP to on-demand platforms.",
-    details: ["Taxi & delivery platforms", "Customer & vendor portals", "iOS, Android & web"],
-    accent: theme.emerald,
+    title: "Websites, web and mobile apps",
+    blurb: "Company websites and custom builds, from first version onwards.",
+    details: ["Corporate websites", "Customer and vendor portals", "iOS, Android and web apps"],
   },
 ];
 
@@ -101,7 +74,7 @@ export const products = [
     tag: "Fintech",
     url: "https://getpaybridge.com",
     pitch: "Employer-enabled access to part of verified earned income, with the cost and payday impact shown before you confirm.",
-    accent: theme.cyan,
+    accent: theme.brand,
     kpis: [
       { label: "Monthly income", value: 450, prefix: "₦", suffix: "K" },
       { label: "Can bridge", value: 100, prefix: "₦", suffix: "K" },
@@ -116,7 +89,7 @@ export const products = [
     tag: "Hotels",
     url: "https://stayview.com.ng",
     pitch: "Property management for Nigerian hotels: front desk, reservations, housekeeping, folios and night audit in one place.",
-    accent: theme.violet,
+    accent: theme.brand,
     kpis: [
       { label: "Occupancy", value: 87, suffix: "%" },
       { label: "Check-ins", value: 42, suffix: "" },
@@ -131,7 +104,7 @@ export const products = [
     tag: "Retail",
     url: "https://stayview.com.ng",
     pitch: "Counter POS for supermarkets and hotel shops: scan, take payment, and stock updates as the sale completes.",
-    accent: theme.emerald,
+    accent: theme.brand,
     kpis: [
       { label: "Sales today", value: 3.8, prefix: "₦", suffix: "M", decimals: 1 },
       { label: "Avg. basket", value: 12400, prefix: "₦", suffix: "" },
@@ -146,7 +119,7 @@ export const products = [
     tag: "Restaurant & Bar",
     url: "https://stayview.com.ng",
     pitch: "Outlet, StayView's restaurant and bar POS, for dine-in, takeaway and room service orders.",
-    accent: theme.cyan,
+    accent: theme.brand,
     kpis: [
       { label: "Open tables", value: 18, suffix: "" },
       { label: "Orders today", value: 164, suffix: "" },
@@ -171,15 +144,16 @@ export const process = [
   { step: "05", title: "Support", text: "SLAs, upgrades and a team that picks up the phone." },
 ];
 
-export const clients: { name: string; sector: string; work: string; url?: string }[] = [
-  { name: "Invest-Trust Asset Management Ltd", sector: "Asset management", work: "Website and office automation built on ERPNext.", url: "https://www.investtrustasset.com/" },
-  { name: "Commerce Alliance Holdings Limited", sector: "Holdings", work: "Corporate website.", url: "https://www.commerceallianceholdings.com/" },
+// `image` is a screenshot in public/clients (1200x750). Clients without one are listed as text.
+export const clients: { name: string; sector: string; work: string; url?: string; image?: string }[] = [
+  { name: "Invest-Trust Asset Management Ltd", sector: "Asset management", work: "Website and office automation built on ERPNext.", url: "https://www.investtrustasset.com/", image: "/clients/invest-trust.jpg" },
+  { name: "GetPayBridge", sector: "Fintech", work: "Fintech application.", url: "https://getpaybridge.com", image: "/clients/getpaybridge.jpg" },
+  { name: "Commerce Alliance Holdings Limited", sector: "Holdings", work: "Corporate website.", url: "https://www.commerceallianceholdings.com/", image: "/clients/commerce-alliance.jpg" },
+  { name: "Zekured", sector: "Microfinance", work: "Website and microfinance application.", url: "https://zekured.com", image: "/clients/zekured.jpg" },
+  { name: "Sigma Securities Limited", sector: "Securities", work: "Corporate website.", url: "https://sigmasecuritiesltd.com.ng/", image: "/clients/sigma.jpg" },
+  { name: "Airoyal Hotel & Suites", sector: "Hospitality", work: "eZee FrontDesk and eZee BurrP deployment, plus website.", url: "https://airoyalhotel.com/", image: "/clients/airoyal.jpg" },
   { name: "MC Kadan", sector: "Business systems", work: "Office ERP built on ERPNext." },
-  { name: "Sigma Securities Limited", sector: "Securities", work: "Corporate website.", url: "https://sigmasecuritiesltd.com.ng/" },
-  { name: "Airoyal Hotel & Suites", sector: "Hospitality", work: "eZee FrontDesk and eZee BurrP deployment, plus website.", url: "https://airoyalhotel.com/" },
   { name: "Proof Hotel & Lounge", sector: "Hospitality", work: "eZee FrontDesk and eZee BurrP deployment." },
-  { name: "GetPayBridge", sector: "Fintech", work: "Fintech application.", url: "https://getpaybridge.com" },
-  { name: "Zekured", sector: "Microfinance", work: "Website and microfinance application.", url: "https://zekured.com" },
 ];
 
 export const partners: { name: string; url?: string }[] = [
@@ -187,31 +161,9 @@ export const partners: { name: string; url?: string }[] = [
   { name: "StayView", url: "https://stayview.com.ng" },
 ];
 
-export const stats = [
-  { label: "Projects delivered", value: 120, suffix: "+" },
-  { label: "Uptime", value: 99.9, suffix: "%", decimals: 1 },
-  { label: "Happy clients", value: 60, suffix: "+" },
-  { label: "Years of experience", value: 8, suffix: "" },
-];
-
-export const code = {
-  filename: "payments.ts",
-  lines: [
-    `import { Payments } from "@your-company/payments";`,
-    ``,
-    `const api = new Payments(process.env.PAYMENTS_SECRET);`,
-    ``,
-    `const charge = await api.charges.create({`,
-    `  amount: 2500000,        // ₦25,000.00 in kobo`,
-    `  currency: "NGN",`,
-    `  customer: "cus_8f2a91",`,
-    `  channel: ["card", "transfer"],`,
-    `  callback_url: "https://shop.ng/paid",`,
-    `});`,
-    ``,
-    `console.log(charge.status); // "success"`,
-  ],
-};
+// Hidden until there are real quotes: the entries below are invented placeholders.
+// Replace them, then set this to true.
+export const showTestimonials = false;
 
 export const testimonials = [
   {
@@ -230,16 +182,3 @@ export const testimonials = [
     role: "Founder, Placeholder Rides",
   },
 ];
-
-export const footerLinks = [
-  { title: "Company", links: [{ label: "Services", href: "#services" }, { label: "Clients", href: "#clients" }, { label: "Process", href: "#process" }, { label: "Contact", href: "#contact" }] },
-];
-
-export const commands: Record<string, string> = {
-  help: "Commands: help, services, clients, contact, status, whoami, clear, exit",
-  services: "Fintech · Business software · Mobile & web apps",
-  clients: "Invest-Trust · Commerce Alliance · MC Kadan · Sigma Securities · Airoyal · Proof Hotel · GetPayBridge · Zekured",
-  contact: "info@techvalorng.com · hello@techvalorng.com · +234 90 1416 9405",
-  status: "All systems operational ✓",
-  whoami: "A curious visitor. Welcome to Techvalor.",
-};

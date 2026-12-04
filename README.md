@@ -1,6 +1,6 @@
 # Techvalor Ent: marketing site
 
-Single-page, dark-mode-first marketing site. Next.js 15 (App Router), Tailwind CSS 3, Framer Motion, GSAP ScrollTrigger, Lenis smooth scroll. The hero globe and particle network are a lightweight custom canvas, with no heavy 3D dependency.
+Single-page marketing site built with Next.js 15 (App Router) and Tailwind CSS 3. Light, editorial layout.
 
 ## Run
 
@@ -15,38 +15,32 @@ Requires Node 18.18+. Keep `typescript` on v5 (Next 15 does not support TypeScri
 
 ## Edit content (one file)
 
-Everything lives in [`src/config/site.ts`](src/config/site.ts): theme colors, company details, nav, hero copy, services, products (KPIs and chart data), tech stack, process steps, stats, code sample, testimonials, footer and terminal commands.
+Everything lives in [`src/config/site.ts`](src/config/site.ts): theme colors, company details, nav, hero copy, services, tech list, process steps, clients, partners, testimonials and products.
 
 Replace these placeholders before launch:
-- `site.url`, `email`, `phone`, `whatsapp` (international format, no `+`), `socials`
-- Stats numbers and testimonials (all fictional)
-- `public/`: logo files are in place (`logo-wide.png`, `logo-full.png`); swap in a dedicated 1200x630 OG image if you like
+- `site.url`, `socials`
+- `testimonials` (all fictional, hidden for now; replace them, then set `showTestimonials` to `true`)
 
-## Hidden: Products section
+## Client screenshots
 
-The code and content are kept (`Products.tsx`, `products` in `site.ts`). To restore it, uncomment the import and `<Products />` in `src/app/page.tsx`, add `{ label: "Products", href: "#products" }` to `nav`, and optionally add back the footer column (widen the footer grid to four columns) and the `products` terminal command.
+Images live in `public/clients/` at 1200x750. Add one and set the client's `image` field; clients without an image are listed as text under "Also".
+
+## Products
+
+The product content is kept in `products` in `site.ts` but has no section on the page. The previous Products component is in git history (commit `c486889`) and used the old design, so it would need restyling.
 
 ## Contact form
 
-`src/app/api/contact/route.ts` validates and logs only. Wire it to email (Resend, SendGrid, SMTP), a CRM, or a Slack webhook.
-
-## Easter egg
-
-Type `help` anywhere, press `Ctrl/Cmd + K`, or enter the Konami code to open the terminal palette.
+`src/app/api/contact/route.ts` validates and logs only, so no email is sent yet. Wire it to email (Resend, SendGrid, SMTP), a CRM, or a Slack webhook.
 
 ## Structure
 
 ```
-src/app                   layout (SEO, JSON-LD, fonts), page, API route
-src/components            Intro, Cursor, Navbar, Terminal, SmoothScroll
-src/components/sections   Hero ... Footer
-src/components/ui         Reveal, TiltCard, Magnetic, Counter, ...
-src/config/site.ts        all content + theme
+src/app           layout (SEO, JSON-LD, font), page, API route
+src/components    Header, Work, Contact, Footer, Logo
+src/config        site.ts (all content + theme)
+public/clients    client website screenshots
 ```
-
-## Accessibility and performance
-
-Semantic landmarks, keyboard-operable tabs and menu, visible focus rings, `aria` labels on diagrams, and `prefers-reduced-motion` support (Lenis, intro, cursor, canvas and animations are disabled or simplified). The custom cursor appears only on fine pointers. Run Lighthouse after deploying to confirm your targets.
 
 ## Deploy
 
